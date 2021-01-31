@@ -1,4 +1,3 @@
-# 数据工程
 
 * [知识域 | Body of Knowledge](#知识域--body-of-knowledge)
 * [文档 | Documents](#文档--documents)
@@ -9,7 +8,7 @@
 
 ## 知识域 | Body of Knowledge
 
-![数据工程](assets/数据工程.png)
+![数据工程](https://github.com/doubleZ0108/Data-Engineering/blob/main/assets/数据工程.png)
 
 <br/>
 
